@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EA Analytics · Central Asia, from the inside</title>
+<meta name="description" content="Independent analysis, field data and evaluation across Central Asia, delivered by a network of 33 regional experts.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1B3A5C;--teal:#2A9D8F;--grey:#5A6472;--light:#F4F6F8;--line:#E2E6EA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;color:#1d2733;line-height:1.6;font-size:17px;background:#fff}
+a{color:var(--teal);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav img{height:44px}
+.nav ul{list-style:none;display:flex;gap:28px;font-size:15px;font-weight:500}
+.nav ul a{color:var(--navy)}
+.nav .cta{background:var(--teal);color:#fff;padding:9px 18px;border-radius:8px}
+.hero{background:var(--navy);color:#fff;padding:96px 0 88px}
+.eyebrow{color:var(--teal);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:18px}
+.hero h1{font-size:46px;line-height:1.15;font-weight:700;max-width:820px;margin-bottom:22px}
+.hero p{font-size:20px;color:#d5dde6;max-width:720px;margin-bottom:34px}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:14px 26px;border-radius:8px;font-weight:600}
+.btn.ghost{background:transparent;border:1.5px solid #8fa3b8;margin-left:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:64px;border-top:1px solid #34567a;padding-top:36px}
+.stats b{display:block;font-size:34px;color:#fff}
+.stats span{color:#b7c4d2;font-size:15px}
+section{padding:84px 0}
+section.alt{background:var(--light)}
+h2{font-size:34px;color:var(--navy);margin-bottom:14px;line-height:1.2}
+.lead{color:var(--grey);font-size:19px;max-width:760px;margin-bottom:44px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px}
+.card h3{color:var(--navy);font-size:19px;margin-bottom:8px}
+.card p{color:var(--grey);font-size:16px}
+.num{color:var(--teal);font-weight:700;font-size:14px;letter-spacing:.08em;margin-bottom:10px;display:block}
+.group{margin-bottom:40px}
+.group h3.gt{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:16px}
+.svc{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:22px 24px}
+.svc h4{color:var(--navy);font-size:18px;margin-bottom:6px}
+.svc p{color:var(--grey);font-size:15.5px}
+.countries{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.country{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;text-align:center}
+.country b{display:block;color:var(--navy);font-size:17px}
+.country span{color:var(--grey);font-size:14px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.step{position:relative;padding-top:52px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step h3{color:var(--navy);font-size:18px;margin-bottom:6px}
+.step p{color:var(--grey);font-size:15.5px}
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact .lead{color:#c9d3de}
+.cbox{display:flex;gap:48px;flex-wrap:wrap;font-size:18px}
+.cbox div span{display:block;color:#8fa3b8;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.cbox a{color:#fff;font-weight:600}
+footer{background:#132b45;color:#8fa3b8;font-size:14px;padding:26px 0}
+@media(max-width:900px){
+ .nav ul li:not(:last-child){display:none}
+ .hero h1{font-size:34px}
+ .stats,.grid3,.grid2,.steps{grid-template-columns:1fr 1fr}
+ .countries{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:560px){
+ .stats,.grid3,.grid2,.steps{grid-template-columns:1fr}
+ .countries{grid-template-columns:repeat(2,1fr)}
+ .btn.ghost{margin:12px 0 0}
+}
+.exp{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.ex{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 26px}
+.ex .tag{display:inline-block;background:#e6f4f2;color:var(--teal);font-weight:600;font-size:13px;padding:3px 10px;border-radius:20px;margin-bottom:10px}
+.ex h3{color:var(--navy);font-size:18px;margin-bottom:8px}
+.ex ul{padding-left:18px;color:var(--grey);font-size:15.5px}
+.ex li{margin-bottom:4px}
+.note{color:var(--grey);font-size:15px;margin-top:22px;font-style:italic}
+@media(max-width:900px){.exp{grid-template-columns:1fr}}
+.ex .str{color:var(--navy);font-weight:500;font-size:15.5px;margin-bottom:10px}
+.also{margin-top:28px;background:var(--light);border-radius:12px;padding:24px 28px}
+.also h3{color:var(--navy);font-size:18px;margin-bottom:10px}
+.also ul{columns:2;column-gap:36px;padding-left:18px;color:var(--grey);font-size:15.5px}
+.also li{margin-bottom:6px;break-inside:avoid}
+@media(max-width:900px){.also ul{columns:1}}
+.hmail{margin:22px 0 0;font-size:17px;color:#d5dde6}
+.hmail a{color:#fff;font-weight:600;border-bottom:1px solid var(--teal)}
+.nav ul a.mail{color:var(--teal);font-weight:600}
+@media(max-width:900px){.nav ul li:has(.mail){display:none}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap nav">
+ <a href="#top"><img src="logo.png" alt="EA Analytics"></a>
+ <ul>
+  <li><a href="#why">Why us</a></li>
+  <li><a href="#services">Services</a></li>
+  <li><a href="#experts">Experts</a></li>
+  <li><a href="#coverage">Coverage</a></li>
+  <li><a href="#approach">Approach</a></li>
+  <li><a class="mail" href="mailto:ea.analytics.ca@gmail.com">ea.analytics.ca@gmail.com</a></li>
+  <li><a class="cta" href="#contact">Contact</a></li>
+ </ul>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+ <div class="eyebrow">Central Asia, from the inside</div>
+ <h1>Analysis and field evidence from people who live and work in the region</h1>
+ <p>EA Analytics is an independent network of Central Asian experts. We give development partners, investors and diplomatic missions the local insight, data and evaluation they need to design programmes and make decisions.</p>
+ <a class="btn" href="mailto:ea.analytics.ca@gmail.com">Discuss a project</a><a class="btn ghost" href="#services">See our services</a>
+ <p class="hmail">Write to us: <a href="mailto:ea.analytics.ca@gmail.com">ea.analytics.ca@gmail.com</a></p>
+ <div class="stats">
+  <div><b>33</b><span>regional experts</span></div>
+  <div><b>6</b><span>countries covered</span></div>
+  <div><b>15</b><span>service lines</span></div>
+  <div><b>1</b><span>point of contact</span></div>
+ </div>
+</div></div>
+
+<section id="why"><div class="wrap">
+ <h2>Why work with us</h2>
+ <p class="lead">International teams often see Central Asia through official statements and desk research. We add what sits behind them: how decisions are actually made, who matters, and what happens on the ground.</p>
+ <div class="grid3">
+  <div class="card"><span class="num">INSIDE KNOWLEDGE</span><h3>Local experts, local languages</h3><p>Our experts are based across the region and work in its languages. Many have experience in government, international organisations, banking and research.</p></div>
+  <div class="card"><span class="num">ONE TEAM</span><h3>A ready team, not a search</h3><p>We assemble the right mix of country and sector experts for each assignment and manage it through one point of contact, so you do not need to recruit consultants one by one.</p></div>
+  <div class="card"><span class="num">INDEPENDENCE</span><h3>Objective by design</h3><p>No client, government or business partner controls our findings. We disclose and avoid conflicts of interest, and we do not assign experts to work that involves their own employers.</p></div>
+ </div>
+ <div class="grid2" style="margin-top:24px">
+  <div class="card"><span class="num">TRAINED ANALYSTS</span><h3>A common analytical school</h3><p>Our experts are graduates of the OSCE Academy in Bishkek in politics, security, economic governance and related fields, which gives the network a shared method and standard. EA Analytics is an independent company and does not represent the OSCE or the Academy.</p></div>
+  <div class="card"><span class="num">CONFIDENTIALITY</span><h3>Discreet by default</h3><p>We treat client briefs, data and sources as confidential. We publish expert profiles, not names. Names are disclosed to a client once the scope and terms of cooperation are agreed.</p></div>
+ </div>
+</div></section>
+
+<section class="alt" id="services"><div class="wrap">
+ <h2>What we deliver</h2>
+ <p class="lead">Fifteen service lines, grouped by the decisions they support. Each can be delivered as a policy brief, a full study, a dataset, an evaluation or a briefing session.</p>
+
+ <div class="group"><h3 class="gt">Energy, resources and climate</h3><div class="grid3">
+  <div class="svc"><h4>Energy market readiness</h4><p>Regulation, tariffs, grid and market reforms, and where investment can realistically enter.</p></div>
+  <div class="svc"><h4>Critical minerals</h4><p>Deposits, licensing, state actors and the politics of extraction and processing.</p></div>
+  <div class="svc"><h4>Water, energy and climate</h4><p>Transboundary water, upstream and downstream trade-offs, and climate risk.</p></div>
+  <div class="svc"><h4>Climate finance preparation</h4><p>Pipeline screening and concept notes ready for green and climate funds.</p></div>
+  <div class="svc"><h4>Tariffs and energy poverty</h4><p>Household impact of tariff reform and options for targeted protection.</p></div>
+ </div></div>
+
+ <div class="group"><h3 class="gt">Governance, security and stability</h3><div class="grid3">
+  <div class="svc"><h4>Barometer of external players</h4><p>Regular tracking of how Russia, China, the EU, the US, Turkey and the Gulf shape the region.</p></div>
+  <div class="svc"><h4>Fergana Valley border resilience</h4><p>Border communities, local tensions and practical conflict-prevention entry points.</p></div>
+  <div class="svc"><h4>Preventing violent extremism</h4><p>Radicalisation drivers, returnees and community-level prevention.</p></div>
+  <div class="svc"><h4>Anti-corruption and procurement</h4><p>Compliance risk, procurement practice and integrity reviews for programmes and investors.</p></div>
+ </div></div>
+
+ <div class="group"><h3 class="gt">People and society</h3><div class="grid3">
+  <div class="svc"><h4>Labour migration</h4><p>Migration flows, remittances, returnees and policy responses in sending countries.</p></div>
+  <div class="svc"><h4>Gender and social assessments</h4><p>Safeguard-ready gender, social and stakeholder analysis for projects.</p></div>
+  <div class="svc"><h4>Field data collection</h4><p>Surveys, interviews and focus groups, including in remote and rural areas.</p></div>
+ </div></div>
+
+ <div class="group" style="margin-bottom:0"><h3 class="gt">Programmes, markets and technology</h3><div class="grid3">
+  <div class="svc"><h4>Monitoring and evaluation</h4><p>Baselines, mid-term and final evaluations, and results frameworks.</p></div>
+  <div class="svc"><h4>Digital and AI readiness</h4><p>Assessment of digital government, infrastructure and skills for AI adoption.</p></div>
+  <div class="svc"><h4>Country briefings and market entry</h4><p>Concise briefings for new missions, programmes and companies entering the region.</p></div>
+ </div></div>
+</div></section>
+
+<section id="experts"><div class="wrap">
+ <h2>Our experts</h2>
+ <p class="lead">Lead experts who can head an assignment and answer for its quality, backed by specialists across energy, finance, migration, procurement and field research. All are available for paid assignments.</p>
+ <div class="exp">
+  <div class="ex"><span class="tag">Kyrgyzstan · Lead expert</span><h3>Energy, water and critical minerals</h3><p class="str">Brings central-bank rigour to the region's most sought-after resource topics.</p><ul><li>Works at a national central bank</li><li>Co-author of European policy research on water security and critical minerals for the energy transition</li><li>Covers a theme now in high demand from the EU, the US and China</li></ul></div>
+  <div class="ex"><span class="tag">Kyrgyzstan · Lead expert</span><h3>Macroeconomics and forecasting</h3><p class="str">Builds the models that a central bank uses to forecast the economy.</p><ul><li>Economic modelling unit of a national central bank</li><li>Quarterly forecasts of GDP growth, inflation and the monetary base</li><li>Complex macro models and data science</li></ul></div>
+  <div class="ex"><span class="tag">Tajikistan · Lead expert</span><h3>Politics, external actors and radicalisation</h3><p class="str">European PhD who studies how the region sees the EU, Russia, China and others.</p><ul><li>PhD in political science from a European university</li><li>EU–Central Asia relations, public opinion, perceptions of external powers, radicalisation</li><li>Research fellowships in Germany, Hungary, Turkey and Kazakhstan</li></ul></div>
+  <div class="ex"><span class="tag">Tajikistan · Lead expert</span><h3>Monitoring, evaluation and learning</h3><p class="str">Fifteen years running and evaluating complex donor programmes.</p><ul><li>Managed multi-country programmes in Central Asia and the South Caucasus</li><li>Designs M&E and learning systems; field research and donor reporting</li><li>Works with governments, development banks, UN agencies and civil society</li></ul></div>
+  <div class="ex"><span class="tag">Tajikistan · Lead expert</span><h3>Labour migration and mobility</h3><p class="str">Practitioner inside the international migration system.</p><ul><li>Programme specialist with an international migration organisation</li><li>Labour mobility, counter-trafficking, safe migration, youth policy</li><li>Researches new labour destinations and recruitment-fraud risks</li></ul></div>
+  <div class="ex"><span class="tag">Uzbekistan · Lead expert</span><h3>Anti-corruption and compliance</h3><p class="str">Internationally certified compliance specialist serving both donors and companies.</p><ul><li>International professional certifications in anti-corruption and compliance</li><li>Lecturer at an American university</li><li>Runs an independent advisory practice</li></ul></div>
+  <div class="ex"><span class="tag">Kyrgyzstan · Lead expert</span><h3>Digital government</h3><p class="str">Turns public services into clear, buildable digital processes.</p><ul><li>Business-process analysis for digital public services: as-is and to-be models, BPMN</li><li>Requirements and project documentation for state digital solutions</li><li>Public and social policy design in complex, conflict-affected settings</li></ul></div>
+  <div class="ex"><span class="tag">Turkmenistan · Expert</span><h3>Security, non-proliferation and Turkmenistan</h3><p class="str">Rare first-hand expertise on the least-covered country in the region.</p><ul><li>Six years with an international security organisation, at headquarters and in the field</li><li>Non-proliferation and regional security</li><li>Experience with a global technology platform on user safety and government relations</li></ul></div>
+ </div>
+<div class="also"><h3>Also in the network</h3><ul>
+  <li>Energy-transition researcher at a European university</li>
+  <li>Analyst at a renewable-energy producers' association: energy poverty and household econometrics</li>
+  <li>Power-sector specialist on a World Bank regional electricity-market project</li>
+  <li>Expert on CASA-1000 and Central Asian electricity exports, working at a UN agency</li>
+  <li>Climate and development finance specialist at a UN development programme</li>
+  <li>Regional development expert with JICA, EU and World Bank project experience</li>
+  <li>Senior adviser on national minorities with an international mission</li>
+  <li>Procurement specialist at a UN agency: tenders, e-procurement, green procurement</li>
+  <li>Survey and data analysts with experience of field data collection in remote areas</li>
+ </ul></div>
+ <p class="note">Names are disclosed once the scope and terms of cooperation are agreed.</p>
+</div></section>
+
+<section class="alt" id="coverage"><div class="wrap">
+ <h2>Where we work</h2>
+ <p class="lead">Experts based in every Central Asian country, with regional and cross-border assignments run as one team.</p>
+ <div class="countries">
+  <div class="country"><b>Kazakhstan</b></div>
+  <div class="country"><b>Kyrgyzstan</b></div>
+  <div class="country"><b>Tajikistan</b></div>
+  <div class="country"><b>Uzbekistan</b></div>
+  <div class="country"><b>Turkmenistan</b></div>
+  <div class="country"><b>Mongolia</b></div>
+ </div>
+</div></section>
+
+<section id="approach"><div class="wrap">
+ <h2>How an assignment works</h2>
+ <p class="lead">Simple, predictable and managed end to end.</p>
+ <div class="steps">
+  <div class="step"><h3>Brief</h3><p>We discuss your question, decision and timeline in a short call.</p></div>
+  <div class="step"><h3>Proposal</h3><p>You receive a scope, team profile, method, timeline and fixed price.</p></div>
+  <div class="step"><h3>Delivery</h3><p>The team works under one lead who handles quality control and communication.</p></div>
+  <div class="step"><h3>Debrief</h3><p>We present findings and remain available for follow-up questions.</p></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <h2>Let us discuss your project</h2>
+ <p class="lead">Tell us what you need to understand or decide. We will reply with a proposed team and approach.</p>
+ <div class="cbox">
+  <div><span>Email</span><a href="mailto:ea.analytics.ca@gmail.com">ea.analytics.ca@gmail.com</a></div>
+  <div><span>Phone / WhatsApp</span><a href="tel:+77762609060">+7 776 260 90 60</a></div>
+  <div><span>Contact person</span>Yermek Abilgaziyev, Founder and Lead</div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 EA Analytics · Central Asia, from the inside · Astana, Kazakhstan · <a href="mailto:ea.analytics.ca@gmail.com" style="color:#c9d3de">ea.analytics.ca@gmail.com</a></div></footer>
+</body>
+</html>
